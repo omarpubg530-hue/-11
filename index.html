@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جورج علق 🎓</title>
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      background: url('file:///C:/Users/pc/Downloads/1000002946.jpeg') no-repeat center center/cover;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      color: #fff;
+    }
+    h1 {
+      margin-top: 40px;
+      font-size: 30px;
+      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.15);
+      padding: 10px 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255,255,255,0.2);
+    }
+    .card {
+      width: 320px;
+      max-width: 90%;
+      margin: 25px;
+      border-radius: 15px;
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.15);
+      box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 100%;
+      height: auto;
+      border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+    .content {
+      padding: 15px;
+      text-align: center;
+    }
+    .content a {
+      display: block;
+      margin: 10px 0;
+      padding: 10px;
+      color: #fff;
+      text-decoration: none;
+      background: rgba(0, 0, 0, 0.3);
+      border-radius: 8px;
+      transition: background 0.3s;
+    }
+    .content a:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🧠 ما قبل الامتحان الشامل اللي هندق فيه بكرة 🎓</h1>
+
+  <!-- الامتحان الشامل الأول -->
+  <div class="card">
+    <img src="https://admin.hassanmaher.com/storage/courses/k2xDNojBSf1CCYYHOhOiJGpE4D3AlfrIX818rtxv.jpg" alt="صورة الامتحان الشامل الأول" onclick="changeBackground('https://admin.hassanmaher.com/storage/courses/k2xDNojBSf1CCYYHOhOiJGpE4D3AlfrIX818rtxv.jpg', 'https://www.youtube.com/watch?v=9wHlPMoMmPg')">
+    <div class="content">
+      <h3>حل الامتحان الشامل </h3>
+      <a href="https://www.youtube.com/watch?v=9wHlPMoMmPg" target="_blank">🎥 مشاهدة فيديو الحل</a>
+    </div>
+  </div>
+
+  <!-- الامتحان الشامل الثاني -->
+  <div class="card">
+    <img src="file:///C:/Users/pc/Downloads/3d164ba53335435a9c38c3afbfdd5864_tplv-jj85edgx6n-image-origin.jpg" alt="صورة الامتحان الشامل الثاني" onclick="changeBackground('https://admin.hassanmaher.com/storage/courses/k2xDNojBSf1CCYYHOhOiJGpE4D3AlfrIX818rtxv.jpg', 'https://www.youtube.com/watch?v=LrO7aC4wayc&t=1s')">
+    <div class="content">
+      <h3>حل ملزمة المراجعة</h3>
+      <a href="https://www.youtube.com/watch?v=LrO7aC4wayc&t=1s" target="_blank">📘 فيديو الجزء الأول</a>
+      <a href="https://www.youtube.com/watch?v=fpvXKk2Dq94" target="_blank">📗 فيديو الجزء الثاني</a>
+    </div>
+  </div>
+
+  <script>
+    function changeBackground(imgSrc, videoSrc) {
+      document.body.style.backgroundImage = `url(${imgSrc})`;
+      document.body.style.backgroundSize = 'cover';
+      document.body.style.backgroundPosition = 'center';
+      document.body.style.backgroundRepeat = 'no-repeat';
+
+      setTimeout(() => {
+        window.location.href = videoSrc;
+      }, 2000); // تأخير لمدة 2 ثانية قبل فتح الفيديو
+    }
+  </script>
+
+</body>
+</html>
